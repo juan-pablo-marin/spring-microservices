@@ -1,0 +1,13 @@
+# Build output
+target/
+*.class
+*.jar
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local env
+.env

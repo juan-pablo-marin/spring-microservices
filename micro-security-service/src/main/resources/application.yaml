@@ -4,7 +4,7 @@ spring:
 mcc-security:
   applications:
     - clientId: web01
-      clientSecret: "{noop}secretweb"
+      clientSecret: "{noop}${CLIENT_SECRET:secretweb}"
 settings:
   issuer-uri: ${URL_SECURITY_SERVICE:http://localhost:9000}
 server:

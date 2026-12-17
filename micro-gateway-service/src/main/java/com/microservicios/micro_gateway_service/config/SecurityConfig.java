@@ -1,4 +1,4 @@
-package com.microservicios.micro_getway_service.config;
+package com.microservicios.micro_gateway_service.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

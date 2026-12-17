@@ -1,4 +1,4 @@
-package com.microservicios.micro_getway_service.config;
+package com.microservicios.micro_gateway_service.config;
 
 
 import org.springframework.beans.factory.annotation.Value;

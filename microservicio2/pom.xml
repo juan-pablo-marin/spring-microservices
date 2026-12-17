@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.aplication.rest</groupId>
-	<artifactId>SpringBootRest</artifactId>
+	<artifactId>microservicio2</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>SpringBootRest</name>
+	<name>microservicio2</name>
 	<description>Api Rest SpringBoot</description>
 	<url/>
 	<licenses>
@@ -28,7 +28,7 @@
 	</scm>
 	<properties>
 		<java.version>21</java.version>
-        <org.projectlombok.version>1.18.34</org.projectlombok.version>
+        <org.projectlombok.version>1.18.42</org.projectlombok.version>
         <org.mapstruct.version>1.6.0</org.mapstruct.version>
         <spring-cloud.version>2025.0.0</spring-cloud.version>
 	</properties>
@@ -110,7 +110,6 @@
                         <exclude>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>${org.projectlombok.version}</version>
                         </exclude>
                     </excludes>
                 </configuration>

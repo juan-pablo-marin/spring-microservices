@@ -1,14 +1,14 @@
-package com.microservicios.micro_getway_service;
+package com.microservicios.micro_gateway_service;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MicroGetwayServiceApplication {
+public class MicroGatewayServiceApplication {
 
 
 	public static void main(String[] args) {
-		SpringApplication.run(MicroGetwayServiceApplication.class, args);
+		SpringApplication.run(MicroGatewayServiceApplication.class, args);
 	}
 
 }
