@@ -1,6 +1,6 @@
 # Spring Boot Microservices: Gateway, OAuth2 and Resilience
 
-[![build](https://github.com/juan-pablo-marin/Microservicios/actions/workflows/build.yml/badge.svg)](https://github.com/juan-pablo-marin/Microservicios/actions/workflows/build.yml)
+[![build](https://github.com/juan-pablo-marin/spring-microservices/actions/workflows/build.yml/badge.svg)](https://github.com/juan-pablo-marin/spring-microservices/actions/workflows/build.yml)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?logo=springboot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-Gateway%20%7C%20OpenFeign-6DB33F?logo=spring&logoColor=white)
